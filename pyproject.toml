@@ -1,0 +1,16 @@
+[project]
+name = "album-classifier"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "paddleocr",
+    "requests",
+    "python-dotenv"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
